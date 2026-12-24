@@ -1,0 +1,20 @@
+"""A tiny expense tracker for learning Git and GitHub."""
+
+expenses = []
+
+
+def add_expense(description, amount):
+    if amount <= 0:
+        raise ValueError("Amount must be positive")
+    expenses.append({"description": description, "amount": amount})
+
+
+def show_expenses():
+    for expense in expenses:
+        print(f"- {expense['description']}: ${expense['amount']:.2f}")
+
+
+if __name__ == "__main__":
+    add_expense("Coffee", 5)
+    add_expense("Lunch", 12)
+    show_expenses()
