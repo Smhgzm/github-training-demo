@@ -13,8 +13,12 @@ def show_expenses():
     for expense in expenses:
         print(f"- {expense['description']}: ${expense['amount']:.2f}")
 
+def calculate_total():
+    return sum(expense["amount"] for expense in expenses)
+
 
 if __name__ == "__main__":
     add_expense("Coffee", 5)
     add_expense("Lunch", 12)
     show_expenses()
+    #print(f"- Total: ${calculate_total():.2f}")
