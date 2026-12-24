@@ -18,7 +18,7 @@ def calculate_total():
 
 
 if __name__ == "__main__":
-    add_expense("Coffee", 7)
+    add_expense("Coffee", 5)
     add_expense("Lunch", 12)
     show_expenses()
     #staged
